@@ -1,0 +1,98 @@
+body{
+    margin: 20px;
+    font-family: "Century Gothic", Verdana, Geneva, Tahoma, sans-serif;
+}
+.card-div#doge-img{
+    width: 150px;
+    padding: auto;
+}
+.card-div{
+    width: 600px;
+    margin: 50px auto;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 0.5rem;
+
+    perspective: 1000px;
+    cursor: pointer;
+
+    background-color: #faedcd;
+    
+}
+
+
+.card-inner {
+  position: relative;
+  width: 500px;
+  height: 270px;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  transform-origin: center;
+  margin: 0 auto;           
+}
+
+
+.card-div:hover .card-inner {
+  transform: rotateY(180deg) rotateX(0deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  padding: 20px;               /* move padding here */
+  backface-visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  box-sizing: border-box;      /* ensures padding doesn't expand element */
+}
+
+
+.card-front {
+    display: flex;
+  background: #c2c5aa;
+  border: 1px solid #e5e7eb;
+}
+
+.card-back {
+    display: flex;
+    padding: 30px;
+  background: #414833;
+  justify-content: center;  /* center vertically */
+  gap: 20px; 
+  color: white;
+  transform: rotateY(180deg);
+}
+
+
+
+.bottom-border-blue{
+    border-bottom: 7px solid #414833;
+}
+
+.dashed-border{
+    border: 1px dashed coral;
+}
+
+.info{
+    text-align: center;
+    padding: 35px;
+    margin: 4px;
+    color: #3b1f08;
+    text-shadow: 3px 2px 3px #a4ac86;
+}
+
+.dot {
+  height: 100px;
+  width: 100px;
+  padding: 50px;
+  justify-content: space-around;
+  background-color:darkred;
+  border-radius: 50%;
+  display: flex;
+  margin: 100px auto;
+}
